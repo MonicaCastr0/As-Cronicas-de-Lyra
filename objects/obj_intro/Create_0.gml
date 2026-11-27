@@ -22,8 +22,8 @@ quebrar = function(_txt, _larg) {
     return _linhas;
 }
 
-var _branco = make_color_rgb(207, 227, 255);
-var _ciano  = make_color_rgb(89, 210, 255);
+var _branco = c_white;
+var _ciano  = make_color_rgb(150, 235, 255);
 
 // vel = letras por frame | pausa = frames que o parágrafo fica na tela depois de digitado
 segs = [
@@ -38,7 +38,7 @@ segs = [
 
 // quebra as linhas de cada parágrafo (usa a fonte da história para medir)
 draw_set_font(fnt_historia);
-var _larg = min(700, display_get_gui_width() * 0.8);
+var _larg = min(960, display_get_gui_width() * 0.85);
 for (var i = 0; i < array_length(segs); i++) {
     var _l = quebrar(segs[i].txt, _larg);
     var _t = -1;

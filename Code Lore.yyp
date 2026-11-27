@@ -34,7 +34,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Code Lore",
   "resources":[
@@ -99,6 +99,7 @@
     {"id":{"name":"Spr_arco","path":"sprites/Spr_arco/Spr_arco.yy",},},
     {"id":{"name":"Spr_arvore","path":"sprites/Spr_arvore/Spr_arvore.yy",},},
     {"id":{"name":"Spr_arvores","path":"sprites/Spr_arvores/Spr_arvores.yy",},},
+    {"id":{"name":"Spr_backgrou_intro","path":"sprites/Spr_backgrou_intro/Spr_backgrou_intro.yy",},},
     {"id":{"name":"Spr_background","path":"sprites/Spr_background/Spr_background.yy",},},
     {"id":{"name":"Spr_bc_hor","path":"sprites/Spr_bc_hor/Spr_bc_hor.yy",},},
     {"id":{"name":"Spr_bc_ver","path":"sprites/Spr_bc_ver/Spr_bc_ver.yy",},},
@@ -195,10 +196,10 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room_alternativo","path":"rooms/Room_alternativo/Room_alternativo.yy",},},
-    {"roomId":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"roomId":{"name":"Room_intro","path":"rooms/Room_intro/Room_intro.yy",},},
-    {"roomId":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
+    {"roomId":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
