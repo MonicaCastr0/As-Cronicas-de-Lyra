@@ -22,14 +22,14 @@ quebrar = function(_txt, _larg) {
     return _linhas;
 }
 
-var _branco = make_color_rgb(207, 227, 255);
-var _ciano  = make_color_rgb(89, 210, 255);
+var _branco = c_white;
+var _ciano  = make_color_rgb(150, 235, 255);
 
 // vel = letras por frame | pausa = frames que o parágrafo fica na tela depois de digitado
 segs = [
     { txt: "Lyra é uma jovem apaixonada por tecnologia e curiosa para saber como as coisas funcionam. Apesar disso, as dificuldades em aprender sobre esse vasto mundo, as comparações com outras pessoas e as cobranças fizeram com que ela começasse a se perguntar sobre sua própria capacidade. Mesmo assim, a jovem permanece firme no que acredita e sempre buscando respostas.", cor: _branco, vel: 0.5, pausa: 120 },
-    { txt: "Após um dia cansativo, Lyra retorna para casa e encontra o seu computador ligado, com um jogo em sua tela, chamado CodeLore. Não encontrou informações sobre quem colocou aquele jogo em seu computador ou sequer de quem pertencia aquilo.", cor: _branco, vel: 0.5, pausa: 120 },
-    { txt: "Curiosa, ela decide executá-lo, imaginando que se trata de um jogo independente. Entretanto, antes mesmo de o menu principal aparecer, a tela apresenta mensagens incomuns, como se o programa estivesse tentando recuperar informações perdidas.", cor: _branco, vel: 0.5, pausa: 120 },
+    { txt: "Após um dia cansativo, Lyra retorna para casa e encontra o sua TV ligada, com um jogo em sua tela, chamado CodeLore. Não encontrou informações sobre quem colocou aquele jogo em sua TV ou sequer de quem pertencia aquilo.", cor: _branco, vel: 0.5, pausa: 120 },
+    { txt: "Curiosa, ela decide iniciá-lo, imaginando que se trata de um jogo independente. Entretanto, antes mesmo do jogo iniciar, a tela apresenta mensagens incomuns, como se o programa estivesse tentando recuperar informações perdidas.", cor: _branco, vel: 0.5, pausa: 120 },
     { txt: "INICIALIZANDO...\nRECUPERANDO FRAGMENTO...\nCONEXÃO ESTABELECIDA.", cor: _ciano, vel: 0.3, pausa: 100 },
     { txt: "Em seguida, uma mensagem surge na tela:", cor: _branco, vel: 0.5, pausa: 70 },
     { txt: "“Você ainda faz perguntas?”", cor: c_white, vel: 0.25, pausa: 150 },
@@ -38,7 +38,7 @@ segs = [
 
 // quebra as linhas de cada parágrafo (usa a fonte da história para medir)
 draw_set_font(fnt_historia);
-var _larg = min(700, display_get_gui_width() * 0.8);
+var _larg = 836; // caixa de 900 menos 32 de espaço em cada lado
 for (var i = 0; i < array_length(segs); i++) {
     var _l = quebrar(segs[i].txt, _larg);
     var _t = -1;
