@@ -4,7 +4,7 @@
   "bboxMode":0,
   "bbox_bottom":940,
   "bbox_left":0,
-  "bbox_right":1670,
+  "bbox_right":1671,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"9c312b46-1c56-48ca-88b7-628468388031","name":"9c312b46-1c56-48ca-88b7-628468388031","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1b386490-5937-43bc-b3a3-8b95d413022d","name":"1b386490-5937-43bc-b3a3-8b95d413022d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":941,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"5cc17c21-e4ee-47e8-b54c-4d97f8a746ff","blendMode":0,"displayName":"default","isLocked":false,"name":"5cc17c21-e4ee-47e8-b54c-4d97f8a746ff","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"5f798881-d6f9-47f8-996c-9aad33f4e738","blendMode":0,"displayName":"default","isLocked":false,"name":"5f798881-d6f9-47f8-996c-9aad33f4e738","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Spr_backgrou_intro",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9c312b46-1c56-48ca-88b7-628468388031","path":"sprites/Spr_backgrou_intro/Spr_backgrou_intro.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a98a0bf6-99da-4318-ac20-b8ec95349b87","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1b386490-5937-43bc-b3a3-8b95d413022d","path":"sprites/Spr_backgrou_intro/Spr_backgrou_intro.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8f2e2c9d-a9fb-4799-aca9-d1059bf7e8ff","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":1671,
+  "width":1672,
 }
